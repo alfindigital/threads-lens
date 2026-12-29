@@ -1,6 +1,6 @@
 # ThreadLens v0.6 → v0.7.0 — Apa yang berubah & cek di mana
 
-> Hasil eksekusi audit 360°. Backup v0.6 ada di `Documents\threads-viral-detector-backup-v0.6.0-20260622-0704`.
+> Hasil eksekusi audit 360° untuk rilis v0.7.
 
 ## ▶️ Cara aktifkan v0.7 (WAJIB)
 1. Buka `chrome://extensions` → kartu **ThreadLens** → klik **⟳ reload**.
